@@ -1,0 +1,34 @@
+[00:00:04.336] Server  LOG      ✓ Ready in 3.3s
+[00:00:26.952] Server  LOG      ○ Compiling / ...
+[00:00:39.120] Server  WARN     ⚠ Cross origin request detected from 192.168.31.24 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:00:39.215] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:40.798] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:40.798] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:40.798] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.31.24:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://192.168.31.24:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769844833830}
+[00:00:52.127] Server  LOG      ○ Compiling /signin ...
+[00:00:54.366] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.31.24:3000/signin color: rgb(120, 120, 120) color: inherit {"dp":"/signin","o":"http://192.168.31.24:3000/signin","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769844847386}
+[00:01:03.470] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.31.24:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://192.168.31.24:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769844856500}
+[00:01:08.966] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.31.24:3000/demo color: rgb(120, 120, 120) color: inherit {"dp":"/demo","o":"http://192.168.31.24:3000/demo","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769844861995}
+[00:01:45.506] Server  LOG      ○ Compiling /dashboard ...
+[00:01:54.403] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:01:54.403] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:01:54.403] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:01:54.403] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:01:54.403] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.31.24:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://192.168.31.24:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769844906891}
+[00:02:52.377] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.31.24:3000/extension color: rgb(120, 120, 120) color: inherit {"dp":"/extension","o":"http://192.168.31.24:3000/extension","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769844965407}
+[00:05:01.534] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.31.24:3000/feedback-chat color: rgb(120, 120, 120) color: inherit {"dp":"/feedback-chat","o":"http://192.168.31.24:3000/feedback-chat","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769845094482}
+[00:05:15.295] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.31.24:3000/feedback color: rgb(120, 120, 120) color: inherit {"dp":"/feedback","o":"http://192.168.31.24:3000/feedback","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769845108194}
+[00:05:19.607] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.31.24:3000/demo color: rgb(120, 120, 120) color: inherit {"dp":"/demo","o":"http://192.168.31.24:3000/demo","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769845112632}
